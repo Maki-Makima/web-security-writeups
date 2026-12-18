@@ -257,6 +257,4 @@ I also tried to be disciplined about *reporting*: proving impact where I could,
 and clearly saying where I couldn't (the upload that stored code but didn't execute
 it). I'd rather under-claim and be trusted than over-claim and be caught.
 
-If you're reviewing this as part of an application: I'm an IT student focused on
-web application security, currently preparing for the BSCP and CPTS, and I'm happy
-to walk through any of this in more depth.
+If you're reviewing this as part of an application: I'm an IT graduate with the eJPT, currently preparing for the HTB CPTS, and I'm happy to walk through any of this in more depth.
